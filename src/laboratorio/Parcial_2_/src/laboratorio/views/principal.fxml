@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="laboratorio.controllers.PrincipalController">
+
+    <top>
+        <VBox spacing="5" padding="10">
+            <children>
+                <Label text="Gestión de Robots" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+                <HBox spacing="10">
+                    <children>
+                        <Label text="Tipo:"/>
+                        <ComboBox fx:id="cbTipo"/>
+                        <Label text="Nombre:"/>
+                        <TextField fx:id="txtNombre" prefWidth="150"/>
+                        <Label text="Energía (0-100):"/>
+                        <TextField fx:id="txtEnergia" prefWidth="60"/>
+                        <Label text="N° serie:"/>
+                        <TextField fx:id="txtNumeroSerie" prefWidth="80"/>
+                    </children>
+                </HBox>
+
+                <HBox spacing="10">
+                    <children>
+                        <Label fx:id="lblExtra" text="Cantidad tareas:"/>
+                        <TextField fx:id="txtExtra" prefWidth="100"/>
+
+                        <Button text="Agregar" onAction="#onAgregar"/>
+                        <Button text="Modificar" onAction="#onModificar"/>
+                        <Button text="Eliminar" onAction="#onEliminar"/>
+                        <Button text="Energía baja" onAction="#onVerEnergiaBaja"/>
+                    </children>
+                </HBox>
+
+                <Label fx:id="lblMensaje" style="-fx-text-fill: red;"/>
+            </children>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tablaRobots">
+            <columns>
+                <TableColumn fx:id="colTipo" text="Tipo" prefWidth="90"/>
+                <TableColumn fx:id="colNombre" text="Nombre" prefWidth="130"/>
+                <TableColumn fx:id="colEnergia" text="Energía" prefWidth="80"/>
+                <TableColumn fx:id="colNumeroSerie" text="N° Serie" prefWidth="100"/>
+                <TableColumn fx:id="colExtra" text="Extra" prefWidth="150"/>
+            </columns>
+        </TableView>
+    </center>
+
+</BorderPane>

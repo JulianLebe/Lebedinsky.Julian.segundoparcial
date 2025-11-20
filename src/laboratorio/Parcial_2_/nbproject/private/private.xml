@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/models/Robot.java</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/models/RobotDomestico.java</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/models/RobotIndustrial.java</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/exceptions/EnergiaInvalidaException.java</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/exceptions/NumeroSerieDuplicadoException.java</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/exceptions/NumeroSerieInvalidoException.java</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/models/RobotManager.java</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/MainApp.java</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/views/principal.fxml</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/controllers/PrincipalController.java</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/views/bajaEnergia.fxml</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/controllers/RobotsBajaEnergiaController.java</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/utils/JsonService.java</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/src/laboratorio/utils/CsvService.java</file>
+            <file>file:/C:/Users/Lebe/Documents/NetBeansProjects/Parcial_2_/nbproject/build-impl.xml</file>
+        </group>
+    </open-files>
+</project-private>
